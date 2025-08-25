@@ -1,2 +1,2 @@
 # ASMProjects
-Using statistical methods and matlab to solve problems.
+Using statistical methods and minitab to solve problems.
